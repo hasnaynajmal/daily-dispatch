@@ -1,5 +1,10 @@
 [
   {
+    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "summary": "Microsoft Research conducted a controlled study on model unlearning and discovered a significant gap between looking like information is forgotten and making it truly resistant to recovery. By changing prompt strategies, researchers found that supposedly forgotten information often remains hidden within the model weights.",
+    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+  },
+  {
     "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
     "summary": "LlamaIndex has released OCRia-nano-1, an 8.1-million-parameter open-weights optical character recognition model designed to run efficiently on CPUs. The model handles text extraction, table rebuilding, and layout recovery for document parsing workflows.",
     "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
@@ -28,10 +33,5 @@
     "title": "Introducing LFM3: Every Modality for Specialized Intelligence | Blog | Liquid AI",
     "summary": "Liquid AI released LFM3, a family of open-weight, 2B-parameter multimodal models sharing a common tri-hybrid backbone. The release includes specialized models for text, vision, audio, omni, and decision tasks optimized for local fine-tuning and edge deployment. The text model supports a 256K context window while maintaining high inference speed and memory efficiency on resource-constrained hardware.",
     "url": "https://www.liquid.ai/blog/lfm3"
-  },
-  {
-    "title": "Clover-35B-A3B: DiffuSpace releases open-source 35-billion-parameter diffusion language model",
-    "summary": "DiffuSpace has released Clover-35B-A3B-Preview under the Apache 2.0 license, a 35-billion-parameter block diffusion language model with a mixture-of-experts architecture. Derived from Qwen3.6-35B-A3B with a bidirectional Gated DeltaNet mechanism, it generates text via parallel diffusion rather than token-by-token autoregression, claiming high throughput speeds on single hardware accelerators.",
-    "url": "https://neuralbrew.ai/en/articles/2026/10/clover-35b-a3b-diffuspace-open-source-diffusion-language-model/"
   }
 ]
