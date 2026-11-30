@@ -36,10 +36,15 @@ def notify_telegram(state: PosterState) -> dict:
 
 
 def send_alert(text: str) -> None:
-    """Best-effort plain-text alert to the same chat; never raises."""
+    """Best-effort private alert; never raises.
+
+    Goes only to TELEGRAM_ALERT_CHAT_ID (e.g. your personal chat), never to the
+    public post channel. If it's unset, the alert is just logged.
+    """
     token = os.getenv("TELEGRAM_BOT_TOKEN")
-    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    chat_id = os.getenv("TELEGRAM_ALERT_CHAT_ID")
     if not token or not chat_id:
+        logger.info("TELEGRAM_ALERT_CHAT_ID not set; skipping Telegram alert.")
         return
     try:
         resp = requests.post(

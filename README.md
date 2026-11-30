@@ -150,6 +150,8 @@ LINKEDIN_AUTHOR_URN=urn:li:person:YOUR_ID
 # Telegram
 TELEGRAM_BOT_TOKEN=your_telegram_bot_token
 TELEGRAM_CHAT_ID=your_personal_chat_id
+# Optional: private chat for failure alerts (never the public channel)
+TELEGRAM_ALERT_CHAT_ID=your_private_chat_id
 ```
 
 ---
@@ -162,7 +164,7 @@ In **Settings → Secrets and variables → Actions**, add:
 
 | Type | Name |
 |---|---|
-| Secret | `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `LINKEDIN_ACCESS_TOKEN`, `LINKEDIN_AUTHOR_URN` |
+| Secret | `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `TELEGRAM_ALERT_CHAT_ID` (optional), `LINKEDIN_ACCESS_TOKEN`, `LINKEDIN_AUTHOR_URN` |
 | Variable (optional) | `GEMINI_MODEL` (default `gemini-flash-lite-latest`), `GEMINI_FALLBACK_MODELS` (default `gemini-flash-latest`), `POST_LINKEDIN` (default `false`) |
 
 GitHub cron runs can start a few minutes late, and scheduled workflows are disabled after 60 days of no repository activity (the daily history commit keeps it active).
