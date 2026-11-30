@@ -6,25 +6,17 @@ An autonomous daily agent that fetches AI news, writes a short LinkedIn post, re
 
 ## Overview
 
-This project is a LangGraph-powered pipeline that runs once a day. It searches the web for the latest AI news across multiple angles, ranks the most newsworthy article, writes a short punchy post in your voice, reviews it for accuracy and quality, and then — after sending you a preview on Telegram — publishes it to LinkedIn.
+This project is a LangGraph-powered pipeline that runs once a day. It pulls the latest AI news from free RSS feeds, ranks the most newsworthy article, writes a short punchy post in your voice, reviews it for accuracy and quality, and then — after sending you a preview on Telegram — publishes it to LinkedIn.
 
 ---
 
 ## Architecture
 
 ```
-Daily Scheduler (GitHub Actions cron)
-        │
-        ├──────────────────────────────────────────┐
-        │                                          │
-   [parallel asyncio]                              │
-        │                                          │
-   ┌────┴─────┐  ┌──────────┐  ┌──────────┐  ┌───┴──────┐
-   │AI releases│  │AI policy │  │AI research│  │AI business│
-   │fetch node │  │fetch node│  │fetch node │  │fetch node │
-   └────┬─────┘  └────┬─────┘  └────┬─────┘  └────┬─────┘
-        │              │              │              │
-        └──────────────┴──────────────┴──────────────┘
+              Daily Scheduler (GitHub Actions cron)
+                               │
+                               ▼
+                       fetch_news node  (14 free RSS feeds, in parallel)
                                │
                                ▼
                       rank_articles node
@@ -52,20 +44,13 @@ Daily Scheduler (GitHub Actions cron)
 ### 1. Daily Scheduler
 Triggers the entire pipeline once per day at 08:00 UTC via the GitHub Actions workflow in `.github/workflows/daily-dispatch.yml`. Running `python main.py` locally (no flags) uses APScheduler instead; `python main.py --once` runs a single pass.
 
-### 2. Fetch Nodes (×4, parallel)
-Four independent search nodes run concurrently via `asyncio`. Each targets a different angle of AI news using the **Ollama Web Search API** (`ollama.com/api/web_search`):
+### 2. `fetch_news` Node
+Fetches free, keyless RSS/Atom feeds in parallel: Hacker News (AI stories with 75+ points), Hugging Face, OpenAI, Google AI, Google DeepMind, Microsoft Research, NVIDIA Developer, AWS ML, GitHub Blog, TechCrunch AI, The Verge AI, MIT Technology Review AI, MarkTechPost, and Simon Willison. The list lives in `FEEDS` in `nodes/fetch_news.py`.
 
-| Node | Search Query |
-|---|---|
-| AI releases | `"new AI model 2026"` |
-| AI policy | `"AI regulation news today"` |
-| AI research | `"AI research paper today"` |
-| AI business | `"AI industry funding 2026"` |
-
-Each node returns a list of articles with `title`, `url`, and `snippet`. All results are merged into the shared LangGraph state.
+Only entries from the last 72 hours are kept (max 10 per feed), deduplicated by URL. Each article has `title`, `url`, and `snippet`. If nothing is fetched, the pipeline stops before calling the LLM.
 
 ### 3. `rank_articles` Node
-Gemini scores all fetched articles across all 4 search lanes. It selects the single most newsworthy, relevant, and recent article. The winner — `{title, url, summary}` — is written to state.
+Gemini scores all fetched articles. It selects the single most newsworthy, relevant, and recent article. The winner — `{title, url, summary}` — is written to state.
 
 ### 4. `write_post` Node
 Gemini writes one short LinkedIn post from the ranked article. The post format is fixed:
@@ -116,7 +101,7 @@ All nodes read from and write to a single `TypedDict` state object:
 ```python
 class PosterState(TypedDict):
     # Search
-    news_results: list[dict]          # all articles from all 4 lanes
+    news_results: list[dict]          # all articles from all feeds
 
     # Ranking
     ranked_article: dict              # {title, url, summary}
@@ -139,12 +124,12 @@ class PosterState(TypedDict):
 |---|---|
 | Agent framework | LangGraph |
 | LLM | Google Gemini (`google-genai`, structured output) |
-| Web search | Ollama Web Search API |
+| News source | Free RSS/Atom feeds (`feedparser`) |
 | Scheduler | GitHub Actions cron (APScheduler for local runs) |
 | LinkedIn | LinkedIn REST API v2 |
 | Telegram | Telegram Bot API |
 | Language | Python 3.11+ |
-| Async | `asyncio` for parallel search nodes |
+| Concurrency | Thread pool for parallel feed fetches |
 
 ---
 
@@ -154,9 +139,8 @@ class PosterState(TypedDict):
 # Gemini
 GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-flash-lite-latest
-
-# Ollama (web search only)
-OLLAMA_API_KEY=your_ollama_api_key
+# Comma-separated models tried if the primary is overloaded or rate-limited
+GEMINI_FALLBACK_MODELS=gemini-flash-latest
 
 # LinkedIn (set POST_LINKEDIN=true to publish)
 POST_LINKEDIN=false
@@ -178,8 +162,8 @@ In **Settings → Secrets and variables → Actions**, add:
 
 | Type | Name |
 |---|---|
-| Secret | `GEMINI_API_KEY`, `OLLAMA_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `LINKEDIN_ACCESS_TOKEN`, `LINKEDIN_AUTHOR_URN` |
-| Variable (optional) | `GEMINI_MODEL` (default `gemini-flash-lite-latest`), `POST_LINKEDIN` (default `false`) |
+| Secret | `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `LINKEDIN_ACCESS_TOKEN`, `LINKEDIN_AUTHOR_URN` |
+| Variable (optional) | `GEMINI_MODEL` (default `gemini-flash-lite-latest`), `GEMINI_FALLBACK_MODELS` (default `gemini-flash-latest`), `POST_LINKEDIN` (default `false`) |
 
 GitHub cron runs can start a few minutes late, and scheduled workflows are disabled after 60 days of no repository activity (the daily history commit keeps it active).
 
@@ -197,7 +181,7 @@ linkedin-ai-poster/
 ├── graph.py                 # LangGraph graph definition + edges
 ├── state.py                 # PosterState TypedDict
 ├── nodes/
-│   ├── fetch_news.py        # 4 parallel search nodes
+│   ├── fetch_news.py        # parallel RSS feed fetcher
 │   ├── rank_articles.py     # article ranking node
 │   ├── write_post.py        # post writing node
 │   ├── review_agent.py      # review + conditional edge logic

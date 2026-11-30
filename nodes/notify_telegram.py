@@ -33,3 +33,20 @@ def notify_telegram(state: PosterState) -> dict:
     except requests.RequestException:
         logger.exception("Failed to send Telegram notification.")
         return {"telegram_status": "failed"}
+
+
+def send_alert(text: str) -> None:
+    """Best-effort plain-text alert to the same chat; never raises."""
+    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        return
+    try:
+        resp = requests.post(
+            f"{TELEGRAM_API}/bot{token}/sendMessage",
+            json={"chat_id": chat_id, "text": text, "disable_web_page_preview": True},
+            timeout=10,
+        )
+        resp.raise_for_status()
+    except requests.RequestException:
+        logger.exception("Failed to send Telegram alert.")
