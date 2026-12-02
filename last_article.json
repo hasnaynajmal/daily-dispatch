@@ -1,5 +1,10 @@
 [
   {
+    "title": "ty 1.0",
+    "summary": "Astral's fast type checker for Python has reached version 1.0 and is now recommended for production use, having become the default and most widely deployed type checker at OpenAI with significant speed and memory efficiency improvements.",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/"
+  },
+  {
     "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
     "summary": "Microsoft Research conducted a controlled study on model unlearning and discovered a significant gap between looking like information is forgotten and making it truly resistant to recovery. By changing prompt strategies, researchers found that supposedly forgotten information often remains hidden within the model weights.",
     "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
@@ -28,10 +33,5 @@
     "title": "Mistral Releases Open-Source Weights for Large 4 AI Model with 1 Trillion Parameters",
     "summary": "Mistral AI has released the open-weights version of its 1.05-terabyte mixture-of-experts model, Large 4 (Le Chonk), supporting up to 1 million tokens in context across 160 languages. Distributed under the Mistral Ecosystem Open-Weight license, the model features specialized enhancements for agentic coding, cybersecurity, and reasoning tasks.",
     "url": "https://forklog.com/en/mistral-releases-open-source-weights-for-large-4-ai-model-with-1-trillion-parameters/"
-  },
-  {
-    "title": "Introducing LFM3: Every Modality for Specialized Intelligence | Blog | Liquid AI",
-    "summary": "Liquid AI released LFM3, a family of open-weight, 2B-parameter multimodal models sharing a common tri-hybrid backbone. The release includes specialized models for text, vision, audio, omni, and decision tasks optimized for local fine-tuning and edge deployment. The text model supports a 256K context window while maintaining high inference speed and memory efficiency on resource-constrained hardware.",
-    "url": "https://www.liquid.ai/blog/lfm3"
   }
 ]
