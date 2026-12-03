@@ -1,5 +1,10 @@
 [
   {
+    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "summary": "Google has launched Gemini 4 Live, a new voice AI model that delivers faster response times and introduces a proactive video feature allowing developers to integrate live camera and screen feeds into applications.",
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+  },
+  {
     "title": "ty 1.0",
     "summary": "Astral's fast type checker for Python has reached version 1.0 and is now recommended for production use, having become the default and most widely deployed type checker at OpenAI with significant speed and memory efficiency improvements.",
     "url": "https://simonwillison.net/2026/Dec/1/ty/"
@@ -28,10 +33,5 @@
     "title": "Deep Principle releases Hydrogen-1.0, a 753B open-weight MoE model for autonomous scientific discovery",
     "summary": "Deep Principle has released Hydrogen-1.0, an open-weight 753-billion parameter Mixture-of-Experts model designed for scientific discovery in fields like chemistry and life sciences. Built by post-training Z.ai's GLM-5.3 on real electronic lab records and agent trajectories, it is made available under a permissive MIT license.",
     "url": "https://freellm.vip/news/deep-principle-releases-hydrogen-1-0-a-753b-open-weight-moe-model-for-autonomous-scientific-discovery"
-  },
-  {
-    "title": "Mistral Releases Open-Source Weights for Large 4 AI Model with 1 Trillion Parameters",
-    "summary": "Mistral AI has released the open-weights version of its 1.05-terabyte mixture-of-experts model, Large 4 (Le Chonk), supporting up to 1 million tokens in context across 160 languages. Distributed under the Mistral Ecosystem Open-Weight license, the model features specialized enhancements for agentic coding, cybersecurity, and reasoning tasks.",
-    "url": "https://forklog.com/en/mistral-releases-open-source-weights-for-large-4-ai-model-with-1-trillion-parameters/"
   }
 ]
