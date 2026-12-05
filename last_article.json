@@ -1,5 +1,10 @@
 [
   {
+    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "summary": "Sakana AI and university partners have introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. This new approach unifies various architectures like GCNs, sheaf networks, and gauge networks as special cases, supported by convergence and transferability proofs.",
+    "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+  },
+  {
     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
     "summary": "Google has launched Gemini 4 Live, a new voice AI model that delivers faster response times and introduces a proactive video feature allowing developers to integrate live camera and screen feeds into applications.",
     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
@@ -28,10 +33,5 @@
     "title": "Tencent Launches Hy4, Joining the Ranks of the World's Leading Open-Source AI Models",
     "summary": "Tencent has released Hy4, its latest open-source AI model featuring native vision capabilities, computer-use support, and major performance gains across long-context and long-horizon tasks. The model is available via Tencent Cloud and OpenRouter, with upcoming model weights and system cards planned for the open-source community.",
     "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"
-  },
-  {
-    "title": "Deep Principle releases Hydrogen-1.0, a 753B open-weight MoE model for autonomous scientific discovery",
-    "summary": "Deep Principle has released Hydrogen-1.0, an open-weight 753-billion parameter Mixture-of-Experts model designed for scientific discovery in fields like chemistry and life sciences. Built by post-training Z.ai's GLM-5.3 on real electronic lab records and agent trajectories, it is made available under a permissive MIT license.",
-    "url": "https://freellm.vip/news/deep-principle-releases-hydrogen-1-0-a-753b-open-weight-moe-model-for-autonomous-scientific-discovery"
   }
 ]
