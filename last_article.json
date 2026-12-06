@@ -1,5 +1,10 @@
 [
   {
+    "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+    "summary": "Amazon has released Chronos-3, a new family of time series foundation models ranging from 25 million to 1.5 billion parameters under the Apache 2.0 license. The models support zero-shot forecasting with a 32K context window and can be guided directly via plain-text notes about specific events like holidays or product launches.",
+    "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+  },
+  {
     "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
     "summary": "Sakana AI and university partners have introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. This new approach unifies various architectures like GCNs, sheaf networks, and gauge networks as special cases, supported by convergence and transferability proofs.",
     "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
@@ -28,10 +33,5 @@
     "title": "Moonshot AI releases Kimi K3.1 Pro model weights",
     "summary": "Moonshot AI has made the model weights for its Kimi K3.1 Pro flagship multimodal model available on Hugging Face for independent deployment. The mixture-of-experts model features 2.8 trillion total parameters, approximately 104 billion active parameters, and a 1-million-token context window.",
     "url": "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/"
-  },
-  {
-    "title": "Tencent Launches Hy4, Joining the Ranks of the World's Leading Open-Source AI Models",
-    "summary": "Tencent has released Hy4, its latest open-source AI model featuring native vision capabilities, computer-use support, and major performance gains across long-context and long-horizon tasks. The model is available via Tencent Cloud and OpenRouter, with upcoming model weights and system cards planned for the open-source community.",
-    "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"
   }
 ]
