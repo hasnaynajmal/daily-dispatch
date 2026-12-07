@@ -1,5 +1,10 @@
 [
   {
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "summary": "GitHub has introduced Copilot Fusion, an agentic coding tool that dynamically selects appropriate models, workflows, and reasoning efforts for individual turns. The system reportedly achieved top ranking on the Artificial Analysis Coding Agent Index while significantly reducing operational costs.",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  },
+  {
     "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
     "summary": "Amazon has released Chronos-3, a new family of time series foundation models ranging from 25 million to 1.5 billion parameters under the Apache 2.0 license. The models support zero-shot forecasting with a 32K context window and can be guided directly via plain-text notes about specific events like holidays or product launches.",
     "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
@@ -28,10 +33,5 @@
     "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
     "summary": "LlamaIndex has released OCRia-nano-1, an 8.1-million-parameter open-weights optical character recognition model designed to run efficiently on CPUs. The model handles text extraction, table rebuilding, and layout recovery for document parsing workflows.",
     "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
-  },
-  {
-    "title": "Moonshot AI releases Kimi K3.1 Pro model weights",
-    "summary": "Moonshot AI has made the model weights for its Kimi K3.1 Pro flagship multimodal model available on Hugging Face for independent deployment. The mixture-of-experts model features 2.8 trillion total parameters, approximately 104 billion active parameters, and a 1-million-token context window.",
-    "url": "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/"
   }
 ]
