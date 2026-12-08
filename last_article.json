@@ -1,5 +1,10 @@
 [
   {
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "summary": "Google has announced Nano Banana 3, a new image model featuring non-destructive editing support, better object differentiation, and layer handling for multi-turn editing tasks.",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+  },
+  {
     "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
     "summary": "GitHub has introduced Copilot Fusion, an agentic coding tool that dynamically selects appropriate models, workflows, and reasoning efforts for individual turns. The system reportedly achieved top ranking on the Artificial Analysis Coding Agent Index while significantly reducing operational costs.",
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
@@ -28,10 +33,5 @@
     "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
     "summary": "Microsoft Research conducted a controlled study on model unlearning and discovered a significant gap between looking like information is forgotten and making it truly resistant to recovery. By changing prompt strategies, researchers found that supposedly forgotten information often remains hidden within the model weights.",
     "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
-  },
-  {
-    "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
-    "summary": "LlamaIndex has released OCRia-nano-1, an 8.1-million-parameter open-weights optical character recognition model designed to run efficiently on CPUs. The model handles text extraction, table rebuilding, and layout recovery for document parsing workflows.",
-    "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
   }
 ]
