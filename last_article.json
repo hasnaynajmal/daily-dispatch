@@ -1,5 +1,10 @@
 [
   {
+    "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+    "summary": "Google DeepMind has launched Gemini 4 Live, a real-time voice model featuring a time-to-first-audio latency of 0.39 seconds alongside Gemini 4 Live Translate supporting over 70 languages. Both models are built to run on the Gemini Live API without increasing pricing.",
+    "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
+  },
+  {
     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
     "summary": "Google has announced Nano Banana 3, a new image model featuring non-destructive editing support, better object differentiation, and layer handling for multi-turn editing tasks.",
     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
@@ -28,10 +33,5 @@
     "title": "ty 1.0",
     "summary": "Astral's fast type checker for Python has reached version 1.0 and is now recommended for production use, having become the default and most widely deployed type checker at OpenAI with significant speed and memory efficiency improvements.",
     "url": "https://simonwillison.net/2026/Dec/1/ty/"
-  },
-  {
-    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-    "summary": "Microsoft Research conducted a controlled study on model unlearning and discovered a significant gap between looking like information is forgotten and making it truly resistant to recovery. By changing prompt strategies, researchers found that supposedly forgotten information often remains hidden within the model weights.",
-    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
   }
 ]
