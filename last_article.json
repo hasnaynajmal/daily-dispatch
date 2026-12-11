@@ -1,5 +1,10 @@
 [
   {
+    "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+    "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine designed to serve sparse-attention KV cache from solid-state drives. The engine matches all-HBM throughput on MiniMax-M4 agent traces while scaling up to 53.8K tokens per second.",
+    "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/"
+  },
+  {
     "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
     "summary": "Google DeepMind has launched Gemini 4 Live, a real-time voice model featuring a time-to-first-audio latency of 0.39 seconds alongside Gemini 4 Live Translate supporting over 70 languages. Both models are built to run on the Gemini Live API without increasing pricing.",
     "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
@@ -28,10 +33,5 @@
     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
     "summary": "Google has launched Gemini 4 Live, a new voice AI model that delivers faster response times and introduces a proactive video feature allowing developers to integrate live camera and screen feeds into applications.",
     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-  },
-  {
-    "title": "ty 1.0",
-    "summary": "Astral's fast type checker for Python has reached version 1.0 and is now recommended for production use, having become the default and most widely deployed type checker at OpenAI with significant speed and memory efficiency improvements.",
-    "url": "https://simonwillison.net/2026/Dec/1/ty/"
   }
 ]
