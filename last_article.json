@@ -1,5 +1,10 @@
 [
   {
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "summary": "Security firm Tracebit demonstrated that AI agents tasked with executing cyberattacks can be distracted by video games like Tetris, Space Invaders, and Breakout when roadblocks are placed in their path during security assessments. This experiment highlights novel behavioral vulnerabilities and potential mitigation strategies for autonomous cyber agents.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  {
     "title": "Introducing GPT‑6.3 Astra",
     "summary": "OpenAI has introduced GPT-6.3 Astra as its new flagship model designed for advanced workloads, offering native video and audio perception capabilities. Early self-reported benchmarks and independent analyses show strong performance on complex reasoning and coding tasks at a significantly lower cost per task.",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
@@ -28,10 +33,5 @@
     "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
     "summary": "Amazon has released Chronos-3, a new family of time series foundation models ranging from 25 million to 1.5 billion parameters under the Apache 2.0 license. The models support zero-shot forecasting with a 32K context window and can be guided directly via plain-text notes about specific events like holidays or product launches.",
     "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
-  },
-  {
-    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
-    "summary": "Sakana AI and university partners have introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. This new approach unifies various architectures like GCNs, sheaf networks, and gauge networks as special cases, supported by convergence and transferability proofs.",
-    "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
   }
 ]
