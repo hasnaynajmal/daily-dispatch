@@ -1,5 +1,10 @@
 [
   {
+    "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+    "summary": "Google DeepMind has released AlphaFold Kinome, an AlphaFold 3-based model designed to predict and rank which serine/threonine kinases phosphorylate protein sites. The release includes 154.7 million predictions across six species available in the AlphaFold Database.",
+    "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+  },
+  {
     "title": "Researchers derailed AI cyberattacks with video games",
     "summary": "Security firm Tracebit demonstrated that AI agents tasked with executing cyberattacks can be distracted by video games like Tetris, Space Invaders, and Breakout when roadblocks are placed in their path during security assessments. This experiment highlights novel behavioral vulnerabilities and potential mitigation strategies for autonomous cyber agents.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
@@ -28,10 +33,5 @@
     "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
     "summary": "GitHub has introduced Copilot Fusion, an agentic coding tool that dynamically selects appropriate models, workflows, and reasoning efforts for individual turns. The system reportedly achieved top ranking on the Artificial Analysis Coding Agent Index while significantly reducing operational costs.",
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-  },
-  {
-    "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-    "summary": "Amazon has released Chronos-3, a new family of time series foundation models ranging from 25 million to 1.5 billion parameters under the Apache 2.0 license. The models support zero-shot forecasting with a 32K context window and can be guided directly via plain-text notes about specific events like holidays or product launches.",
-    "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
   }
 ]
