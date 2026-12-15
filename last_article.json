@@ -1,5 +1,10 @@
 [
   {
+    "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+    "summary": "DeepSeek has released an MIT-licensed update to its V4.1-Flash model that integrates desktop computer use and parallel tool calling capabilities. The updated model achieves a score of 61.1 on Terminal-Bench 4.1 while maintaining its previous API pricing structure.",
+    "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+  },
+  {
     "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
     "summary": "Google DeepMind has released AlphaFold Kinome, an AlphaFold 3-based model designed to predict and rank which serine/threonine kinases phosphorylate protein sites. The release includes 154.7 million predictions across six species available in the AlphaFold Database.",
     "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
@@ -28,10 +33,5 @@
     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
     "summary": "Google has announced Nano Banana 3, a new image model featuring non-destructive editing support, better object differentiation, and layer handling for multi-turn editing tasks.",
     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-  },
-  {
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "summary": "GitHub has introduced Copilot Fusion, an agentic coding tool that dynamically selects appropriate models, workflows, and reasoning efforts for individual turns. The system reportedly achieved top ranking on the Artificial Analysis Coding Agent Index while significantly reducing operational costs.",
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
   }
 ]
