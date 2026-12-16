@@ -1,5 +1,10 @@
 [
   {
+    "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+    "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8-billion-parameter model designed to help AI agents make fast, accurate judgments such as tool selection and safety verification. The model evaluates options in a single forward pass and scores competitively on the Artificial Analysis Decision Index.",
+    "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
+  },
+  {
     "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
     "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small model. It achieves competitive performance on unseen benchmarks while using 35% fewer output tokens, though its weights are released for non-commercial use.",
     "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/"
@@ -28,10 +33,5 @@
     "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
     "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine designed to serve sparse-attention KV cache from solid-state drives. The engine matches all-HBM throughput on MiniMax-M4 agent traces while scaling up to 53.8K tokens per second.",
     "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/"
-  },
-  {
-    "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-    "summary": "Google DeepMind has launched Gemini 4 Live, a real-time voice model featuring a time-to-first-audio latency of 0.39 seconds alongside Gemini 4 Live Translate supporting over 70 languages. Both models are built to run on the Gemini Live API without increasing pricing.",
-    "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
   }
 ]
