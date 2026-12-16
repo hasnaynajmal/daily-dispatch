@@ -1,5 +1,10 @@
 [
   {
+    "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+    "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small model. It achieves competitive performance on unseen benchmarks while using 35% fewer output tokens, though its weights are released for non-commercial use.",
+    "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/"
+  },
+  {
     "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
     "summary": "DeepSeek has released an MIT-licensed update to its V4.1-Flash model that integrates desktop computer use and parallel tool calling capabilities. The updated model achieves a score of 61.1 on Terminal-Bench 4.1 while maintaining its previous API pricing structure.",
     "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
@@ -28,10 +33,5 @@
     "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
     "summary": "Google DeepMind has launched Gemini 4 Live, a real-time voice model featuring a time-to-first-audio latency of 0.39 seconds alongside Gemini 4 Live Translate supporting over 70 languages. Both models are built to run on the Gemini Live API without increasing pricing.",
     "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
-  },
-  {
-    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "summary": "Google has announced Nano Banana 3, a new image model featuring non-destructive editing support, better object differentiation, and layer handling for multi-turn editing tasks.",
-    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
   }
 ]
