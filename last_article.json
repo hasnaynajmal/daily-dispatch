@@ -1,5 +1,10 @@
 [
   {
+    "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+    "summary": "Perplexity has released Hydra 1 Flash, a 321B open-weight model designed for web research that features a 1 million token context window. The model can operate individually or as a multi-agent team sharing weights, offering developers cost-effective web research capabilities.",
+    "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
+  },
+  {
     "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
     "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8-billion-parameter model designed to help AI agents make fast, accurate judgments such as tool selection and safety verification. The model evaluates options in a single forward pass and scores competitively on the Artificial Analysis Decision Index.",
     "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
@@ -28,10 +33,5 @@
     "title": "Introducing GPT‑6.3 Astra",
     "summary": "OpenAI has introduced GPT-6.3 Astra as its new flagship model designed for advanced workloads, offering native video and audio perception capabilities. Early self-reported benchmarks and independent analyses show strong performance on complex reasoning and coding tasks at a significantly lower cost per task.",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-  },
-  {
-    "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-    "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine designed to serve sparse-attention KV cache from solid-state drives. The engine matches all-HBM throughput on MiniMax-M4 agent traces while scaling up to 53.8K tokens per second.",
-    "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/"
   }
 ]
