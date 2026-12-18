@@ -1,5 +1,10 @@
 [
   {
+    "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+    "summary": "Google DeepMind has introduced EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model designed to map medical images, clinical text, and single-cell data into a unified space. The model outperforms MedSigLIP across a majority of benchmark tasks, providing developers with a powerful open tool for biomedical AI applications.",
+    "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
+  },
+  {
     "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
     "summary": "Perplexity has released Hydra 1 Flash, a 321B open-weight model designed for web research that features a 1 million token context window. The model can operate individually or as a multi-agent team sharing weights, offering developers cost-effective web research capabilities.",
     "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
@@ -28,10 +33,5 @@
     "title": "Researchers derailed AI cyberattacks with video games",
     "summary": "Security firm Tracebit demonstrated that AI agents tasked with executing cyberattacks can be distracted by video games like Tetris, Space Invaders, and Breakout when roadblocks are placed in their path during security assessments. This experiment highlights novel behavioral vulnerabilities and potential mitigation strategies for autonomous cyber agents.",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-  },
-  {
-    "title": "Introducing GPT‑6.3 Astra",
-    "summary": "OpenAI has introduced GPT-6.3 Astra as its new flagship model designed for advanced workloads, offering native video and audio perception capabilities. Early self-reported benchmarks and independent analyses show strong performance on complex reasoning and coding tasks at a significantly lower cost per task.",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
   }
 ]
