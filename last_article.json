@@ -1,5 +1,10 @@
 [
   {
+    "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+    "summary": "Liquid AI has introduced ParaTTT, a novel method for parallelizing test-time training layers combined with deep MLP memories. The 340M-parameter model achieves a 7.3x training speedup over traditional TTT-MLP while exhibiting superior performance on document extraction benchmarks like SWDE and FDA.",
+    "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
+  },
+  {
     "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
     "summary": "Google DeepMind has introduced EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model designed to map medical images, clinical text, and single-cell data into a unified space. The model outperforms MedSigLIP across a majority of benchmark tasks, providing developers with a powerful open tool for biomedical AI applications.",
     "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
@@ -28,10 +33,5 @@
     "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
     "summary": "Google DeepMind has released AlphaFold Kinome, an AlphaFold 3-based model designed to predict and rank which serine/threonine kinases phosphorylate protein sites. The release includes 154.7 million predictions across six species available in the AlphaFold Database.",
     "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
-  },
-  {
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "summary": "Security firm Tracebit demonstrated that AI agents tasked with executing cyberattacks can be distracted by video games like Tetris, Space Invaders, and Breakout when roadblocks are placed in their path during security assessments. This experiment highlights novel behavioral vulnerabilities and potential mitigation strategies for autonomous cyber agents.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
   }
 ]
