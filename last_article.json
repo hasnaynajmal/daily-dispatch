@@ -1,5 +1,10 @@
 [
   {
+    "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+    "summary": "Prime Intellect has introduced INTELLECT-4, a 284B open-weight Mixture of Experts model trained natively as a recursive language model. It shows strong performance on the APEX-Agents benchmark, offering AI developers a new open option for building advanced agentic systems.",
+    "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+  },
+  {
     "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
     "summary": "Google Research has introduced an experimental agent system called Model Specializer designed to automate and optimize LLM fine-tuning. The system dynamically routes between SFT and prompt optimization while auditing metrics, improving held-out performance across simulated runs.",
     "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
@@ -28,10 +33,5 @@
     "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
     "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small model. It achieves competitive performance on unseen benchmarks while using 35% fewer output tokens, though its weights are released for non-commercial use.",
     "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/"
-  },
-  {
-    "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-    "summary": "DeepSeek has released an MIT-licensed update to its V4.1-Flash model that integrates desktop computer use and parallel tool calling capabilities. The updated model achieves a score of 61.1 on Terminal-Bench 4.1 while maintaining its previous API pricing structure.",
-    "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
   }
 ]
