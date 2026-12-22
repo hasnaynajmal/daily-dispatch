@@ -1,5 +1,10 @@
 [
   {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "OpenAI introduced GPT-6.2 Cyber, a new specialized model designed for vulnerability research and binary reverse engineering, available in early access through Daybreak Red. The release is accompanied by efforts to loosen restrictions for cybersecurity professionals.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
     "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
     "summary": "Prime Intellect has introduced INTELLECT-4, a 284B open-weight Mixture of Experts model trained natively as a recursive language model. It shows strong performance on the APEX-Agents benchmark, offering AI developers a new open option for building advanced agentic systems.",
     "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
@@ -28,10 +33,5 @@
     "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
     "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8-billion-parameter model designed to help AI agents make fast, accurate judgments such as tool selection and safety verification. The model evaluates options in a single forward pass and scores competitively on the Artificial Analysis Decision Index.",
     "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
-  },
-  {
-    "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
-    "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small model. It achieves competitive performance on unseen benchmarks while using 35% fewer output tokens, though its weights are released for non-commercial use.",
-    "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/"
   }
 ]
