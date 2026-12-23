@@ -1,5 +1,10 @@
 [
   {
+    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "summary": "Zuora successfully transitioned its on-call incident-triage agent to the open-weight Qwen3.6-27B model using only production traces via Amazon Bedrock AgentCore and Amazon SageMaker AI. This agentic reinforcement learning approach significantly increased P2 incident recall on live shadow traffic without requiring human-labeled data.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+  },
+  {
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "summary": "OpenAI introduced GPT-6.2 Cyber, a new specialized model designed for vulnerability research and binary reverse engineering, available in early access through Daybreak Red. The release is accompanied by efforts to loosen restrictions for cybersecurity professionals.",
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
@@ -28,10 +33,5 @@
     "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
     "summary": "Perplexity has released Hydra 1 Flash, a 321B open-weight model designed for web research that features a 1 million token context window. The model can operate individually or as a multi-agent team sharing weights, offering developers cost-effective web research capabilities.",
     "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
-  },
-  {
-    "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-    "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8-billion-parameter model designed to help AI agents make fast, accurate judgments such as tool selection and safety verification. The model evaluates options in a single forward pass and scores competitively on the Artificial Analysis Decision Index.",
-    "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
   }
 ]
