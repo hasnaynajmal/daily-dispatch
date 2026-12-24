@@ -1,5 +1,10 @@
 [
   {
+    "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+    "summary": "Microsoft Research has released Agensh 1.5, an open-source multi-agent harness without a lead agent. The framework enables 16 Claude agents to achieve 75.7% accuracy on 5 hard ProgramBench tasks using the same 96 agent-hours as a single agent, outperforming the single-agent setup at a lower cost.",
+    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
+  },
+  {
     "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
     "summary": "Zuora successfully transitioned its on-call incident-triage agent to the open-weight Qwen3.6-27B model using only production traces via Amazon Bedrock AgentCore and Amazon SageMaker AI. This agentic reinforcement learning approach significantly increased P2 incident recall on live shadow traffic without requiring human-labeled data.",
     "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
@@ -28,10 +33,5 @@
     "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
     "summary": "Google DeepMind has introduced EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model designed to map medical images, clinical text, and single-cell data into a unified space. The model outperforms MedSigLIP across a majority of benchmark tasks, providing developers with a powerful open tool for biomedical AI applications.",
     "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
-  },
-  {
-    "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-    "summary": "Perplexity has released Hydra 1 Flash, a 321B open-weight model designed for web research that features a 1 million token context window. The model can operate individually or as a multi-agent team sharing weights, offering developers cost-effective web research capabilities.",
-    "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
   }
 ]
