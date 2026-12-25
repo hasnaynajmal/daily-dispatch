@@ -1,5 +1,10 @@
 [
   {
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "summary": "Simon Willison details his complete process for building and shipping a new Datasette plugin using the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code assistance. The article provides practical developer workflows for creating custom tools and publishing them directly to PyPI.",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+  },
+  {
     "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
     "summary": "Microsoft Research has released Agensh 1.5, an open-source multi-agent harness without a lead agent. The framework enables 16 Claude agents to achieve 75.7% accuracy on 5 hard ProgramBench tasks using the same 96 agent-hours as a single agent, outperforming the single-agent setup at a lower cost.",
     "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
@@ -28,10 +33,5 @@
     "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
     "summary": "Liquid AI has introduced ParaTTT, a novel method for parallelizing test-time training layers combined with deep MLP memories. The 340M-parameter model achieves a 7.3x training speedup over traditional TTT-MLP while exhibiting superior performance on document extraction benchmarks like SWDE and FDA.",
     "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
-  },
-  {
-    "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-    "summary": "Google DeepMind has introduced EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model designed to map medical images, clinical text, and single-cell data into a unified space. The model outperforms MedSigLIP across a majority of benchmark tasks, providing developers with a powerful open tool for biomedical AI applications.",
-    "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
   }
 ]
