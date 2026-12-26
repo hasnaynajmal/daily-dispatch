@@ -1,5 +1,10 @@
 [
   {
+    "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+    "summary": "This comprehensive field guide reviews the top 20 AI technologies that defined 2026, ranging from decision models to reinforcement learning environments. Each section details the underlying mechanisms, top-performing models and tools, and practical limitations or failure modes.",
+    "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
+  },
+  {
     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
     "summary": "Simon Willison details his complete process for building and shipping a new Datasette plugin using the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code assistance. The article provides practical developer workflows for creating custom tools and publishing them directly to PyPI.",
     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
@@ -28,10 +33,5 @@
     "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
     "summary": "Google Research has introduced an experimental agent system called Model Specializer designed to automate and optimize LLM fine-tuning. The system dynamically routes between SFT and prompt optimization while auditing metrics, improving held-out performance across simulated runs.",
     "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
-  },
-  {
-    "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-    "summary": "Liquid AI has introduced ParaTTT, a novel method for parallelizing test-time training layers combined with deep MLP memories. The 340M-parameter model achieves a 7.3x training speedup over traditional TTT-MLP while exhibiting superior performance on document extraction benchmarks like SWDE and FDA.",
-    "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
   }
 ]
