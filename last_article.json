@@ -1,5 +1,10 @@
 [
   {
+    "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+    "summary": "CyberTofue has released Superintelligence 1, a compact 72.9M-parameter reasoning model pretrained on 20B tokens. The release includes training code and performance evaluations on benchmarks like GSM8K and SciQ, providing a valuable open resource for researchers studying small reasoning models.",
+    "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
+  },
+  {
     "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
     "summary": "This comprehensive field guide reviews the top 20 AI technologies that defined 2026, ranging from decision models to reinforcement learning environments. Each section details the underlying mechanisms, top-performing models and tools, and practical limitations or failure modes.",
     "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
@@ -28,10 +33,5 @@
     "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
     "summary": "Prime Intellect has introduced INTELLECT-4, a 284B open-weight Mixture of Experts model trained natively as a recursive language model. It shows strong performance on the APEX-Agents benchmark, offering AI developers a new open option for building advanced agentic systems.",
     "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
-  },
-  {
-    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-    "summary": "Google Research has introduced an experimental agent system called Model Specializer designed to automate and optimize LLM fine-tuning. The system dynamically routes between SFT and prompt optimization while auditing metrics, improving held-out performance across simulated runs.",
-    "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
   }
 ]
