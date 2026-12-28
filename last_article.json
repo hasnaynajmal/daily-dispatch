@@ -1,5 +1,10 @@
 [
   {
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "summary": "WEX and AWS Professional Services developed a shared Model Context Protocol (MCP) gateway utilizing Amazon Bedrock AgentCore. The architecture grants thousands of employees and automated AI agents secure, Okta-authenticated access to enterprise platforms like GitHub and Jira while ensuring every operation maps directly to a verified identity.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+  },
+  {
     "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
     "summary": "CyberTofue has released Superintelligence 1, a compact 72.9M-parameter reasoning model pretrained on 20B tokens. The release includes training code and performance evaluations on benchmarks like GSM8K and SciQ, providing a valuable open resource for researchers studying small reasoning models.",
     "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
@@ -28,10 +33,5 @@
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "summary": "OpenAI introduced GPT-6.2 Cyber, a new specialized model designed for vulnerability research and binary reverse engineering, available in early access through Daybreak Red. The release is accompanied by efforts to loosen restrictions for cybersecurity professionals.",
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-  },
-  {
-    "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-    "summary": "Prime Intellect has introduced INTELLECT-4, a 284B open-weight Mixture of Experts model trained natively as a recursive language model. It shows strong performance on the APEX-Agents benchmark, offering AI developers a new open option for building advanced agentic systems.",
-    "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
   }
 ]
