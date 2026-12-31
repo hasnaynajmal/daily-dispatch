@@ -1,5 +1,10 @@
 [
   {
+    "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+    "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of three hosted speech models featuring a live full-duplex conversation model, an ASR model supporting 153 languages, and a TTS model supporting 138 languages with separate voice and style control.",
+    "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+  },
+  {
     "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
     "summary": "Alibaba's Qwen team has launched Qwen-Image-3.5, a hosted image generation and editing model designed for multi-round workflows. The model scores 1,481 on the Arena single image edit board, supports up to 10 reference images, and is made available via an API.",
     "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
@@ -28,10 +33,5 @@
     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
     "summary": "Simon Willison details his complete process for building and shipping a new Datasette plugin using the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code assistance. The article provides practical developer workflows for creating custom tools and publishing them directly to PyPI.",
     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
-  },
-  {
-    "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-    "summary": "Microsoft Research has released Agensh 1.5, an open-source multi-agent harness without a lead agent. The framework enables 16 Claude agents to achieve 75.7% accuracy on 5 hard ProgramBench tasks using the same 96 agent-hours as a single agent, outperforming the single-agent setup at a lower cost.",
-    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
   }
 ]
