@@ -1,5 +1,10 @@
 [
   {
+    "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+    "summary": "Google Cloud has open-sourced SpannerCG, a code graph designed for AI coding agents to query via the Model Context Protocol (MCP) instead of traditional file searches. The tool aims to reduce token consumption for code navigation, though outside performance benchmarks remain mixed.",
+    "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
+  },
+  {
     "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
     "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of three hosted speech models featuring a live full-duplex conversation model, an ASR model supporting 153 languages, and a TTS model supporting 138 languages with separate voice and style control.",
     "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
@@ -28,10 +33,5 @@
     "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
     "summary": "This comprehensive field guide reviews the top 20 AI technologies that defined 2026, ranging from decision models to reinforcement learning environments. Each section details the underlying mechanisms, top-performing models and tools, and practical limitations or failure modes.",
     "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
-  },
-  {
-    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-    "summary": "Simon Willison details his complete process for building and shipping a new Datasette plugin using the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code assistance. The article provides practical developer workflows for creating custom tools and publishing them directly to PyPI.",
-    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
   }
 ]
