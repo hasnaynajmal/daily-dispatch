@@ -1,5 +1,10 @@
 [
   {
+    "title": "SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M",
+    "summary": "SpaceXSI has launched Grok 5 Beta, a 1.8-trillion parameter looped transformer model aimed at coding and knowledge work. The model achieves a score of 60 on the Artificial Analysis Intelligence Index and is priced at $2 for input and $6 for output per million tokens.",
+    "url": "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/"
+  },
+  {
     "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
     "summary": "Google Cloud has open-sourced SpannerCG, a code graph designed for AI coding agents to query via the Model Context Protocol (MCP) instead of traditional file searches. The tool aims to reduce token consumption for code navigation, though outside performance benchmarks remain mixed.",
     "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
@@ -28,10 +33,5 @@
     "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
     "summary": "CyberTofue has released Superintelligence 1, a compact 72.9M-parameter reasoning model pretrained on 20B tokens. The release includes training code and performance evaluations on benchmarks like GSM8K and SciQ, providing a valuable open resource for researchers studying small reasoning models.",
     "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
-  },
-  {
-    "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-    "summary": "This comprehensive field guide reviews the top 20 AI technologies that defined 2026, ranging from decision models to reinforcement learning environments. Each section details the underlying mechanisms, top-performing models and tools, and practical limitations or failure modes.",
-    "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
   }
 ]
